@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Mumina!</title>
+    <style>
+        :root {
+            --bg: #f5e3d5;
+            --surface: #f1d4c4;
+            --surface-strong: #c79a7d;
+            --text: #4a2f21;
+            --muted: #70513f;
+            --accent: #8a5b46;
+            --shadow: 0 20px 40px rgba(88, 50, 30, 0.18);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html, body {
+            margin: 0;
+            min-height: 100%;
+            font-family: "Inter", system-ui, sans-serif;
+            background: radial-gradient(circle at top, #f9eee5 0%, #ebd3c1 48%, #c49a7d 100%);
+            color: var(--text);
+        }
+
+        body {
+            padding: 0;
+        }
+
+        .page {
+            width: min(1120px, 100%);
+            margin: 0 auto;
+            padding: 32px 24px 48px;
+        }
+
+        .hero {
+            background: linear-gradient(180deg, rgba(255,255,255,0.92), rgba(237,206,191,0.9));
+            border-radius: 34px;
+            padding: 42px;
+            box-shadow: var(--shadow);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            width: 260px;
+            height: 260px;
+            border-radius: 50%;
+            background: rgba(138, 91, 70, 0.12);
+            top: -40px;
+            right: -60px;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-bottom: 24px;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: clamp(2.4rem, 4vw, 3.8rem);
+            line-height: 1.02;
+        }
+
+        .subtitle {
+            display: inline-flex;
+            padding: 10px 18px;
+            border-radius: 999px;
+            background: rgba(138, 91, 70, 0.14);
+            color: var(--accent);
+            font-size: 0.9rem;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            font-weight: 700;
+            margin-bottom: 18px;
+        }
+
+        .hero-text p {
+            margin: 24px 0 0;
+            max-width: 38rem;
+            line-height: 1.8;
+            color: var(--muted);
+            font-size: 1.05rem;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 14px 28px;
+            border-radius: 999px;
+            text-decoration: none;
+            font-weight: 700;
+            color: #fff;
+            background: linear-gradient(135deg, #af7a5e, #8b5d44);
+            box-shadow: 0 16px 30px rgba(125, 73, 49, 0.22);
+            margin-top: 28px;
+        }
+
+        .hero-grid {
+            display: grid;
+            gap: 24px;
+            margin-top: 42px;
+        }
+
+        .flower-card {
+            position: relative;
+            padding: 26px;
+            border-radius: 28px;
+            background: rgba(255,255,255,0.85);
+            border: 1px solid rgba(138, 91, 70, 0.14);
+            box-shadow: 0 18px 30px rgba(115, 66, 42, 0.08);
+        }
+
+        .flower-card h2 {
+            margin: 0 0 12px;
+            font-size: 1.35rem;
+        }
+
+        .flower-card p {
+            margin: 0;
+            color: var(--muted);
+            line-height: 1.7;
+        }
+
+        .flower-art {
+            display: grid;
+            gap: 18px;
+            margin-top: 42px;
+        }
+
+        .flower-art span {
+            display: inline-flex;
+            width: 72px;
+            height: 72px;
+            border-radius: 50%;
+            background: radial-gradient(circle at 30% 30%, #f6d0c1 0%, #c78b71 42%, #7a4e37 100%);
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .flower-art span::before,
+        .flower-art span::after {
+            content: "";
+            position: absolute;
+            width: 52%;
+            height: 52%;
+            border-radius: 50%;
+            background: inherit;
+            top: 20%;
+            left: 20%;
+            transform-origin: center;
+        }
+
+        .flower-art span::before {
+            transform: rotate(45deg);
+        }
+
+        .flower-art span::after {
+            transform: rotate(-45deg);
+        }
+
+        footer {
+            margin-top: 44px;
+            text-align: center;
+            color: var(--muted);
+        }
+
+        @media (max-width: 780px) {
+            .page {
+                padding: 24px 18px 36px;
+            }
+
+            .hero {
+                padding: 28px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <div class="hero">
+            <header>
+                <div>
+                    <span class="subtitle">For Mumina</span>
+                    <h1>Happy Birthday, Beautiful</h1>
+                    <div class="hero-text">
+                        <p>Today is all about you. May your day bloom with warmth, joy, and the soft glow of every sweet moment.</p>
+                    </div>
+                </div>
+                <a class="btn" href="home.html">Open Your Birthday Card</a>
+            </header>
+
+            <div class="hero-grid">
+                <div class="flower-card">
+                    <h2>Warm Wishes</h2>
+                    <p>May your year ahead be filled with love, laughter, and little moments that feel like petals falling softly.</p>
+                </div>
+                <div class="flower-card">
+                    <h2>Brown & Blossoms</h2>
+                    <p>Wrapped in cozy brown tones and floral charm, this page is made to celebrate the amazing you.</p>
+                </div>
+            </div>
+
+            <div class="flower-art">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+
+        <footer>
+            <p>We love you so much, Mumina.</p>
+        </footer>
+    </div>
+</body>
+</html>

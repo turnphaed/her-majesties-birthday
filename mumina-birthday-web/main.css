@@ -1,0 +1,53 @@
+body {
+    background-color: #d2b48c; /* Light brown background */
+    color: #4b3d2e; /* Darker brown text */
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #8b4513; /* Saddle brown for header */
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+h1 {
+    font-size: 2.5em;
+    margin: 0;
+}
+
+h2 {
+    font-size: 2em;
+    margin: 10px 0;
+}
+
+.message {
+    padding: 20px;
+    text-align: center;
+    font-size: 1.5em;
+}
+
+.image-container {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.image-container img {
+    max-width: 100%;
+    height: auto;
+    border: 5px solid #4b3d2e; /* Darker brown border */
+    border-radius: 10px;
+}
+
+.footer {
+    background-color: #8b4513; /* Same as header */
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
