@@ -1,0 +1,21 @@
+{
+  "name": "mumina-birthday-web",
+  "version": "1.0.0",
+  "description": "A birthday webpage dedicated to Mumina, featuring a landing page and a homepage with a brown color scheme.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "live-server src",
+    "build": "echo 'Build step can be added here'"
+  },
+  "keywords": [
+    "birthday",
+    "mumina",
+    "webpage"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "live-server": "^1.2.1"
+  }
+}
